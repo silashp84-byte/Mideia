@@ -1,0 +1,7 @@
+{
+  "name": "AI Media Creator",
+  "description": "An AI-powered application to generate images and short videos from text prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
